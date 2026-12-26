@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Blur background",
+    "tr": "Bulanık arka plan"
+  },
+  "category": "background",
+  "order": 100,
+  "layers": [
+    {
+      "type": "background",
+      "blur": 2.4
+    }
+  ]
+}

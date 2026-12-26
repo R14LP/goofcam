@@ -1,0 +1,16 @@
+{
+  "name": {
+    "en": "Datamosh Glide",
+    "tr": "Datamosh Kaydır"
+  },
+  "category": "color",
+  "order": 121,
+  "layers": [
+    {
+      "type": "mosh",
+      "mode": "glide",
+      "repeats": 4,
+      "opacity": 0.5
+    }
+  ]
+}

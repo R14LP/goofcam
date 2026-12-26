@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Studio",
+    "tr": "Stüdyo"
+  },
+  "category": "background",
+  "order": 101,
+  "layers": [
+    {
+      "type": "background",
+      "image": "studio.webp"
+    }
+  ]
+}

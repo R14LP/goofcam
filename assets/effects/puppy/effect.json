@@ -1,0 +1,64 @@
+{
+  "name": {
+    "en": "Panting puppy",
+    "tr": "Dilli köpek"
+  },
+  "category": "cute",
+  "order": 2,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.4
+    },
+    {
+      "type": "sprite",
+      "texture": "ears.webp",
+      "at": 10,
+      "width": 1.68,
+      "offset": [
+        0,
+        0.155,
+        -0.19
+      ],
+      "curve": 0.1,
+      "flex": 1
+    },
+    {
+      "type": "sprite",
+      "texture": "nose.webp",
+      "at": 4,
+      "width": 0.34,
+      "offset": [
+        0,
+        0.012,
+        0.04
+      ],
+      "curve": 0.16,
+      "flex": 0
+    },
+    {
+      "type": "sprite",
+      "texture": "tongue.webp",
+      "at": [
+        13,
+        14
+      ],
+      "width": 0.51,
+      "offset": [
+        0,
+        0.24,
+        0.05
+      ],
+      "billboard": true,
+      "frames": 12,
+      "columns": 6,
+      "fps": 20,
+      "trigger": {
+        "expression": "jawOpen",
+        "above": 0.2
+      },
+      "flex": 0.87
+    }
+  ],
+  "featured": true
+}

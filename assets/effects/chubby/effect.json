@@ -1,0 +1,46 @@
+{
+  "name": {
+    "en": "Chubby",
+    "tr": "Tombul"
+  },
+  "category": "funny",
+  "order": 14,
+  "layers": [
+    {
+      "type": "warp",
+      "points": [
+        {
+          "at": 205,
+          "radius": 0.62,
+          "bulge": 0.32,
+          "shift": [
+            -0.11,
+            0
+          ]
+        },
+        {
+          "at": 425,
+          "radius": 0.62,
+          "bulge": 0.32,
+          "shift": [
+            0.11,
+            0
+          ]
+        },
+        {
+          "at": 152,
+          "radius": 0.5,
+          "bulge": 0.25
+        },
+        {
+          "at": [
+            1,
+            168
+          ],
+          "radius": 0.4,
+          "bulge": -0.22
+        }
+      ]
+    }
+  ]
+}

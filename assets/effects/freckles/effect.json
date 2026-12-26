@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Freckles",
+    "tr": "Çil"
+  },
+  "category": "beauty",
+  "order": 45,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.4
+    },
+    {
+      "type": "faceTexture",
+      "texture": "freckles.webp",
+      "blend": "multiply",
+      "opacity": 1
+    }
+  ]
+}

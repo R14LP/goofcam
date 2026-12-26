@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Blue eyes",
+    "tr": "Mavi göz"
+  },
+  "category": "beauty",
+  "order": 43,
+  "layers": [
+    {
+      "type": "iris",
+      "color": [
+        0.25,
+        0.55,
+        0.95
+      ],
+      "opacity": 0.85
+    }
+  ]
+}

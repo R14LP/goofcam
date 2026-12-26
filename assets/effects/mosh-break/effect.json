@@ -1,0 +1,16 @@
+{
+  "name": {
+    "en": "Datamosh Break",
+    "tr": "Datamosh Dondur"
+  },
+  "category": "color",
+  "order": 122,
+  "layers": [
+    {
+      "type": "mosh",
+      "mode": "break",
+      "repeats": 4,
+      "opacity": 0.5
+    }
+  ]
+}

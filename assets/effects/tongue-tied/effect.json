@@ -1,0 +1,45 @@
+{
+  "name": {
+    "en": "Tongue Tied",
+    "tr": "Dilim Dolandı"
+  },
+  "category": "funny",
+  "order": 34,
+  "layers": [
+    {
+      "type": "warp",
+      "points": [
+        {
+          "at": [
+            13,
+            14
+          ],
+          "radius": 0.38,
+          "bulge": 0.42
+        }
+      ]
+    },
+    {
+      "type": "sprite",
+      "at": [
+        13,
+        14
+      ],
+      "texture": "tongue.webp",
+      "width": 0.74,
+      "offset": [
+        0,
+        0.36,
+        0.08
+      ],
+      "frames": 12,
+      "columns": 6,
+      "fps": 15,
+      "flex": 1,
+      "trigger": {
+        "expression": "jawOpen",
+        "above": 0.14
+      }
+    }
+  ]
+}

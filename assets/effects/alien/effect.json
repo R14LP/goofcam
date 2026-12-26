@@ -1,0 +1,108 @@
+{
+  "name": {
+    "en": "Alien",
+    "tr": "Uzaylı"
+  },
+  "category": "characters",
+  "order": 67,
+  "layers": [
+    {
+      "type": "overlay",
+      "texture": "scene.webp"
+    },
+    {
+      "type": "sprite",
+      "texture": "alien.webp",
+      "at": [
+        234,
+        454
+      ],
+      "width": 2.334,
+      "offset": [
+        0,
+        0.159,
+        0.0
+      ],
+      "billboard": true,
+      "frames": 19,
+      "columns": 6,
+      "follow": {
+        "expression": "headYaw",
+        "from": -45,
+        "to": 45
+      },
+      "flex": 0.72
+    },
+    {
+      "type": "faceParts",
+      "feather": 0.48,
+      "melt": 0.78,
+      "parts": [
+        {
+          "at": [
+            0,
+            17
+          ],
+          "size": [
+            0.59,
+            0.15
+          ],
+          "stretch": [
+            0,
+            17
+          ],
+          "to": [
+            234,
+            454
+          ],
+          "shift": [
+            0.0,
+            0.196
+          ],
+          "scale": 0.91,
+          "depth": 0.509
+        },
+        {
+          "at": [
+            33,
+            133
+          ],
+          "size": [
+            0.35,
+            0.2
+          ],
+          "to": [
+            234,
+            454
+          ],
+          "shift": [
+            -0.21,
+            -0.098
+          ],
+          "scale": 0.91,
+          "depth": 0.509
+        },
+        {
+          "at": [
+            263,
+            362
+          ],
+          "size": [
+            0.35,
+            0.2
+          ],
+          "to": [
+            234,
+            454
+          ],
+          "shift": [
+            0.21,
+            -0.098
+          ],
+          "scale": 0.91,
+          "depth": 0.509
+        }
+      ]
+    }
+  ]
+}

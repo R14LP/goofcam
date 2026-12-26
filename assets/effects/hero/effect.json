@@ -1,0 +1,30 @@
+{
+  "name": {
+    "en": "Hero",
+    "tr": "Kahraman"
+  },
+  "category": "characters",
+  "order": 68,
+  "layers": [
+    {
+      "type": "sprite",
+      "at": [
+        33,
+        263
+      ],
+      "texture": "mask.webp",
+      "width": 1.01,
+      "offset": [
+        0,
+        0.01,
+        0.05
+      ],
+      "curve": 0.17
+    },
+    {
+      "type": "color",
+      "contrast": 1.1,
+      "saturation": 1.12
+    }
+  ]
+}

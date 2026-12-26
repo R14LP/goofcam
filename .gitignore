@@ -1,0 +1,18 @@
+target/
+/dist/
+*.log
+__pycache__/
+*.pyc
+
+# Never publish keys or local settings
+.env*
+*.pem
+*.pfx
+*.p12
+*.key
+credentials*
+.claude/
+
+# Reference material that is not ours
+SnapCamera_UI_Reference.png
+snap_camera_efekt_referanslari.txt

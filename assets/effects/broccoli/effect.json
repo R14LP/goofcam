@@ -1,0 +1,101 @@
+{
+  "name": {
+    "en": "Broccoli",
+    "tr": "Brokoli"
+  },
+  "category": "characters",
+  "order": 66,
+  "layers": [
+    {
+      "type": "overlay",
+      "texture": "scene.webp"
+    },
+    {
+      "type": "sprite",
+      "texture": "broccoli.webp",
+      "at": [
+        234,
+        454
+      ],
+      "width": 1.8,
+      "offset": [
+        0,
+        -0.02,
+        0
+      ],
+      "billboard": true,
+      "flex": 0.34
+    },
+    {
+      "type": "faceParts",
+      "feather": 0.42,
+      "melt": 0.57,
+      "parts": [
+        {
+          "at": [
+            0,
+            17
+          ],
+          "size": [
+            0.59,
+            0.15
+          ],
+          "stretch": [
+            0,
+            17
+          ],
+          "to": [
+            234,
+            454
+          ],
+          "shift": [
+            0,
+            -0.002
+          ],
+          "scale": 1.2,
+          "depth": 0.15
+        },
+        {
+          "at": [
+            33,
+            133
+          ],
+          "size": [
+            0.35,
+            0.2
+          ],
+          "to": [
+            234,
+            454
+          ],
+          "shift": [
+            -0.215,
+            -0.29
+          ],
+          "scale": 1.2,
+          "depth": 0.15
+        },
+        {
+          "at": [
+            263,
+            362
+          ],
+          "size": [
+            0.35,
+            0.2
+          ],
+          "to": [
+            234,
+            454
+          ],
+          "shift": [
+            0.215,
+            -0.29
+          ],
+          "scale": 1.2,
+          "depth": 0.15
+        }
+      ]
+    }
+  ]
+}

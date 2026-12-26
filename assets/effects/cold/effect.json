@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Winter",
+    "tr": "Kış"
+  },
+  "category": "color",
+  "order": 97,
+  "layers": [
+    {
+      "type": "color",
+      "saturation": 0.88,
+      "contrast": 1.05,
+      "shadows": [
+        -0.02,
+        0.03,
+        0.12
+      ],
+      "shadowsAmount": 0.9,
+      "highlights": [
+        -0.04,
+        0.02,
+        0.06
+      ],
+      "highlightsAmount": 0.9
+    }
+  ]
+}

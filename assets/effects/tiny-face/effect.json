@@ -1,0 +1,24 @@
+{
+  "name": {
+    "en": "Tiny Face",
+    "tr": "Minik Yüz"
+  },
+  "category": "funny",
+  "order": 15,
+  "layers": [
+    {
+      "type": "warp",
+      "points": [
+        {
+          "at": [
+            1,
+            168,
+            0
+          ],
+          "radius": 0.85,
+          "bulge": -0.8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "Smooth",
+    "tr": "Pürüzsüz"
+  },
+  "category": "beauty",
+  "order": 40,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 1,
+      "brighten": 0.13
+    }
+  ]
+}

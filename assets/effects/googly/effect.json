@@ -1,0 +1,74 @@
+{
+  "name": {
+    "en": "Googly Eyes",
+    "tr": "Oynak Gözler"
+  },
+  "category": "funny",
+  "order": 25,
+  "layers": [
+    {
+      "type": "sprite",
+      "texture": "eye.webp",
+      "at": [
+        33,
+        7,
+        163,
+        144,
+        145,
+        153,
+        154,
+        155,
+        133,
+        173,
+        157,
+        158,
+        159,
+        160,
+        161,
+        246
+      ],
+      "width": 0.44,
+      "offset": [
+        -0.02,
+        0,
+        0.05
+      ],
+      "frames": 18,
+      "columns": 6,
+      "fps": 15,
+      "flip": false
+    },
+    {
+      "type": "sprite",
+      "texture": "eye.webp",
+      "at": [
+        263,
+        249,
+        390,
+        373,
+        374,
+        380,
+        381,
+        382,
+        362,
+        398,
+        384,
+        385,
+        386,
+        387,
+        388,
+        466
+      ],
+      "width": 0.44,
+      "offset": [
+        0.02,
+        0,
+        0.05
+      ],
+      "frames": 18,
+      "columns": 6,
+      "fps": 15,
+      "flip": true
+    }
+  ]
+}

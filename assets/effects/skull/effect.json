@@ -1,0 +1,31 @@
+{
+  "name": {
+    "en": "Skull",
+    "tr": "Kuru kafa"
+  },
+  "category": "dark",
+  "order": 83,
+  "layers": [
+    {
+      "type": "sprite",
+      "at": [
+        33,
+        263
+      ],
+      "texture": "paint.webp",
+      "width": 1.09,
+      "offset": [
+        0,
+        0.145,
+        0.05
+      ],
+      "curve": 0.17
+    },
+    {
+      "type": "color",
+      "saturation": 0.7,
+      "contrast": 1.12,
+      "vignette": 0.6
+    }
+  ]
+}

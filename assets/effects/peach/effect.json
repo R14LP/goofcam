@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Peach",
+    "tr": "Şeftali"
+  },
+  "category": "beauty",
+  "order": 42,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.7,
+      "brighten": 0.15
+    },
+    {
+      "type": "faceTexture",
+      "texture": "makeup.webp",
+      "blend": "multiply",
+      "opacity": 0.8
+    },
+    {
+      "type": "faceTexture",
+      "texture": "lips.webp",
+      "blend": "multiply",
+      "opacity": 0.6
+    }
+  ]
+}

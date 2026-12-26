@@ -1,0 +1,36 @@
+{
+  "name": {
+    "en": "Big Brain",
+    "tr": "Koca Kafa"
+  },
+  "category": "funny",
+  "order": 16,
+  "layers": [
+    {
+      "type": "warp",
+      "points": [
+        {
+          "at": 10,
+          "radius": 1.0,
+          "bulge": 0.45
+        },
+        {
+          "at": 172,
+          "radius": 0.5,
+          "shift": [
+            0.13,
+            0
+          ]
+        },
+        {
+          "at": 397,
+          "radius": 0.5,
+          "shift": [
+            -0.13,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

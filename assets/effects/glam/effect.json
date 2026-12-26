@@ -1,0 +1,38 @@
+{
+  "name": {
+    "en": "Glam",
+    "tr": "Işıltı"
+  },
+  "category": "beauty",
+  "order": 41,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.75,
+      "brighten": 0.12
+    },
+    {
+      "type": "faceTexture",
+      "texture": "makeup.webp",
+      "blend": "multiply",
+      "opacity": 0.85
+    },
+    {
+      "type": "faceTexture",
+      "texture": "lips.webp",
+      "blend": "multiply",
+      "opacity": 0.75
+    },
+    {
+      "type": "color",
+      "saturation": 1.06,
+      "contrast": 1.03,
+      "highlights": [
+        0.05,
+        0.02,
+        0.0
+      ],
+      "highlightsAmount": 1.0
+    }
+  ]
+}

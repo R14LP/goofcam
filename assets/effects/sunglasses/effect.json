@@ -1,0 +1,23 @@
+{
+  "name": {
+    "en": "Sunglasses",
+    "tr": "Güneş Gözlüğü"
+  },
+  "category": "funny",
+  "order": 21,
+  "layers": [
+    {
+      "type": "sprite",
+      "texture": "glasses.webp",
+      "at": 168,
+      "width": 1.18,
+      "offset": [
+        0,
+        0.052,
+        0.07
+      ],
+      "curve": 0.17,
+      "flex": 0
+    }
+  ]
+}

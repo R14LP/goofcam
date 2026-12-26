@@ -1,0 +1,44 @@
+{
+  "name": {
+    "en": "Little devil",
+    "tr": "Şeytan"
+  },
+  "category": "dark",
+  "order": 80,
+  "layers": [
+    {
+      "type": "iris",
+      "color": [
+        0.95,
+        0.12,
+        0.1
+      ],
+      "opacity": 0.9
+    },
+    {
+      "type": "sprite",
+      "texture": "horns.webp",
+      "at": 10,
+      "width": 1.08,
+      "offset": [
+        0,
+        -0.12,
+        -0.07
+      ],
+      "curve": 0.12,
+      "flex": 0
+    },
+    {
+      "type": "color",
+      "contrast": 1.08,
+      "saturation": 0.95,
+      "vignette": 0.7,
+      "shadows": [
+        0.1,
+        -0.02,
+        -0.02
+      ],
+      "shadowsAmount": 1
+    }
+  ]
+}

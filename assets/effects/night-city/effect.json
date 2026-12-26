@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Night city",
+    "tr": "Gece şehir"
+  },
+  "category": "background",
+  "order": 102,
+  "layers": [
+    {
+      "type": "background",
+      "image": "city.webp"
+    }
+  ]
+}

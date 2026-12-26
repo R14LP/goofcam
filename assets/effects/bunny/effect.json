@@ -1,0 +1,47 @@
+{
+  "name": {
+    "en": "Bunny",
+    "tr": "Tavşan"
+  },
+  "category": "cute",
+  "order": 6,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.6,
+      "brighten": 0.1
+    },
+    {
+      "type": "faceTexture",
+      "texture": "blush.webp",
+      "blend": "multiply",
+      "opacity": 0.7
+    },
+    {
+      "type": "sprite",
+      "texture": "ears.webp",
+      "at": 10,
+      "width": 0.95,
+      "offset": [
+        0,
+        -0.21,
+        -0.14
+      ],
+      "curve": 0.09,
+      "flex": 0.2
+    },
+    {
+      "type": "sprite",
+      "texture": "nose.webp",
+      "at": 4,
+      "width": 0.44,
+      "offset": [
+        0,
+        0.078,
+        0.02
+      ],
+      "curve": 0.12,
+      "flex": 0
+    }
+  ]
+}

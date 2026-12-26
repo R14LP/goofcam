@@ -1,0 +1,19 @@
+[workspace]
+members = ["app", "editor"]
+default-members = ["app"]
+exclude = ["vendor"]
+resolver = "3"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+
+# Fast to rebuild while developing, still optimised.
+[profile.fast]
+inherits = "release"
+lto = false
+codegen-units = 16
+incremental = true
+strip = false

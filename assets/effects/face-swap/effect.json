@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Face Swap",
+    "tr": "Yüz Değiştirme"
+  },
+  "category": "funny",
+  "order": 27,
+  "layers": [
+    {
+      "type": "faceSwap"
+    }
+  ],
+  "featured": true
+}

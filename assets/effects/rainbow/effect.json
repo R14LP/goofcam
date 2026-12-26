@@ -1,0 +1,80 @@
+{
+  "name": {
+    "en": "Rainbow mouth",
+    "tr": "Gökkuşağı kusma"
+  },
+  "category": "funny",
+  "order": 28,
+  "layers": [
+    {
+      "type": "warp",
+      "points": [
+        {
+          "at": [
+            33,
+            7,
+            163,
+            144,
+            145,
+            153,
+            154,
+            155,
+            133,
+            173,
+            157,
+            158,
+            159,
+            160,
+            161,
+            246
+          ],
+          "radius": 0.26,
+          "bulge": 0.38
+        },
+        {
+          "at": [
+            263,
+            249,
+            390,
+            373,
+            374,
+            380,
+            381,
+            382,
+            362,
+            398,
+            384,
+            385,
+            386,
+            387,
+            388,
+            466
+          ],
+          "radius": 0.26,
+          "bulge": 0.38
+        }
+      ]
+    },
+    {
+      "type": "sprite",
+      "texture": "rainbow.webp",
+      "at": [
+        13,
+        14
+      ],
+      "width": 0.72,
+      "offset": [
+        0,
+        0.84,
+        0.02
+      ],
+      "frames": 12,
+      "columns": 6,
+      "fps": 18,
+      "trigger": {
+        "expression": "jawOpen",
+        "above": 0.22
+      }
+    }
+  ]
+}

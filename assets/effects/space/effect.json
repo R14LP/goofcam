@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Space",
+    "tr": "Uzay"
+  },
+  "category": "background",
+  "order": 103,
+  "layers": [
+    {
+      "type": "background",
+      "image": "space.webp"
+    }
+  ]
+}

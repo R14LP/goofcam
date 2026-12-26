@@ -1,0 +1,23 @@
+{
+  "name": {
+    "en": "Crown",
+    "tr": "Taç"
+  },
+  "category": "funny",
+  "order": 22,
+  "layers": [
+    {
+      "type": "sprite",
+      "texture": "crown.webp",
+      "at": 10,
+      "width": 1.19,
+      "offset": [
+        0,
+        -0.23,
+        0.02
+      ],
+      "curve": 0.16,
+      "flex": 0
+    }
+  ]
+}

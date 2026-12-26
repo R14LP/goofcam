@@ -1,0 +1,56 @@
+{
+  "name": {
+    "en": "Cat Face",
+    "tr": "Kedi Yüzü"
+  },
+  "category": "cute",
+  "order": 3,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.55,
+      "brighten": 0.08
+    },
+    {
+      "type": "warp",
+      "points": [
+        {
+          "at": 159,
+          "radius": 0.2,
+          "bulge": 0.18
+        },
+        {
+          "at": 386,
+          "radius": 0.2,
+          "bulge": 0.18
+        }
+      ]
+    },
+    {
+      "type": "sprite",
+      "texture": "ears.webp",
+      "at": 10,
+      "width": 1.27,
+      "offset": [
+        0,
+        -0.085,
+        -0.13
+      ],
+      "curve": 0.1,
+      "flex": 0.1
+    },
+    {
+      "type": "sprite",
+      "texture": "whiskers.webp",
+      "at": 4,
+      "width": 1.21,
+      "offset": [
+        0,
+        0.08,
+        0.03
+      ],
+      "curve": 0.12,
+      "flex": 0
+    }
+  ]
+}

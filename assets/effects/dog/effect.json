@@ -1,0 +1,90 @@
+{
+  "name": {
+    "en": "Dog Face",
+    "tr": "Köpek Yüzü"
+  },
+  "category": "cute",
+  "order": 1,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.5,
+      "brighten": 0.06
+    },
+    {
+      "type": "sprite",
+      "texture": "ears.webp",
+      "at": 10,
+      "width": 1.58,
+      "offset": [
+        0,
+        0.12,
+        -0.16
+      ],
+      "curve": 0.12,
+      "flex": 0.78
+    },
+    {
+      "type": "sprite",
+      "texture": "snout.webp",
+      "at": 4,
+      "width": 0.54,
+      "offset": [
+        0,
+        0.036,
+        0.035
+      ],
+      "curve": 0.19,
+      "flex": 0
+    },
+    {
+      "type": "sprite",
+      "texture": "streak.webp",
+      "at": [
+        13,
+        14
+      ],
+      "width": 0.77,
+      "offset": [
+        0,
+        -0.31,
+        0.05
+      ],
+      "billboard": true,
+      "pinAt": 14,
+      "frames": 30,
+      "columns": 6,
+      "fps": 25,
+      "once": true,
+      "trigger": {
+        "expression": "jawOpen",
+        "above": 0.185
+      }
+    },
+    {
+      "type": "sprite",
+      "texture": "tongue.webp",
+      "at": [
+        13,
+        14
+      ],
+      "width": 0.84,
+      "offset": [
+        0,
+        0,
+        0.05
+      ],
+      "billboard": true,
+      "frames": 30,
+      "columns": 6,
+      "fps": 25,
+      "once": true,
+      "trigger": {
+        "expression": "jawOpen",
+        "above": 0.185
+      },
+      "flex": 0.53
+    }
+  ],
+  "featured": true
+}

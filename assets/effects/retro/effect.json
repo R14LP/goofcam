@@ -1,0 +1,29 @@
+{
+  "name": {
+    "en": "Retro",
+    "tr": "Retro"
+  },
+  "category": "color",
+  "order": 95,
+  "layers": [
+    {
+      "type": "color",
+      "saturation": 0.82,
+      "contrast": 0.94,
+      "shadows": [
+        0.06,
+        0.04,
+        0.12
+      ],
+      "shadowsAmount": 1.0,
+      "highlights": [
+        0.06,
+        0.03,
+        -0.1
+      ],
+      "highlightsAmount": 1.0,
+      "grain": 0.05,
+      "vignette": 0.4
+    }
+  ]
+}

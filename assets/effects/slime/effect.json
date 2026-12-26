@@ -1,0 +1,34 @@
+{
+  "name": {
+    "en": "Slime",
+    "tr": "Yeşil Jel"
+  },
+  "category": "funny",
+  "order": 24,
+  "layers": [
+    {
+      "type": "sprite",
+      "texture": "slime.webp",
+      "at": 10,
+      "width": 1.27,
+      "offset": [
+        0,
+        0.26,
+        -0.01
+      ],
+      "curve": 0.18,
+      "flex": 0.95
+    },
+    {
+      "type": "color",
+      "saturation": 1.05,
+      "shadows": [
+        -0.01,
+        0.05,
+        -0.01
+      ],
+      "shadowsAmount": 1
+    }
+  ],
+  "featured": true
+}

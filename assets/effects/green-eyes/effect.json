@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Green eyes",
+    "tr": "Yeşil göz"
+  },
+  "category": "beauty",
+  "order": 44,
+  "layers": [
+    {
+      "type": "iris",
+      "color": [
+        0.3,
+        0.75,
+        0.4
+      ],
+      "opacity": 0.85
+    }
+  ]
+}

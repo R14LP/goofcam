@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sunset",
+    "tr": "Gün batımı"
+  },
+  "category": "color",
+  "order": 93,
+  "layers": [
+    {
+      "type": "color",
+      "contrast": 1.06,
+      "saturation": 1.12,
+      "shadows": [
+        0.08,
+        0.0,
+        0.08
+      ],
+      "shadowsAmount": 0.8,
+      "highlights": [
+        0.12,
+        0.05,
+        -0.08
+      ],
+      "highlightsAmount": 0.9,
+      "vignette": 0.35
+    }
+  ]
+}

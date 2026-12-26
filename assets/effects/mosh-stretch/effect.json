@@ -1,0 +1,16 @@
+{
+  "name": {
+    "en": "Datamosh Stretch",
+    "tr": "Datamosh Uzat"
+  },
+  "category": "color",
+  "order": 120,
+  "layers": [
+    {
+      "type": "mosh",
+      "mode": "stretch",
+      "repeats": 4,
+      "opacity": 0.5
+    }
+  ]
+}

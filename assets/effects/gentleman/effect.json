@@ -1,0 +1,36 @@
+{
+  "name": {
+    "en": "Gentleman",
+    "tr": "Beyefendi"
+  },
+  "category": "funny",
+  "order": 23,
+  "layers": [
+    {
+      "type": "sprite",
+      "texture": "mustache.webp",
+      "at": 164,
+      "width": 0.64,
+      "offset": [
+        0,
+        0.014,
+        0.04
+      ],
+      "curve": 0.15,
+      "flex": 0.35
+    },
+    {
+      "type": "sprite",
+      "texture": "hat.webp",
+      "at": 10,
+      "width": 1.19,
+      "offset": [
+        0,
+        -0.3,
+        0
+      ],
+      "curve": 0.15,
+      "flex": 0
+    }
+  ]
+}

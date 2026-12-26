@@ -1,0 +1,42 @@
+{
+  "name": {
+    "en": "Pop Cat",
+    "tr": "Patlayan Kedi"
+  },
+  "category": "characters",
+  "order": 4,
+  "layers": [
+    {
+      "type": "overlay",
+      "texture": "scene.webp"
+    },
+    {
+      "type": "sprite",
+      "texture": "popcat.webp",
+      "at": [
+        234,
+        454
+      ],
+      "width": 1.75,
+      "offset": [
+        0,
+        0.01,
+        0
+      ],
+      "billboard": false,
+      "frames": 4,
+      "columns": 2,
+      "follow": {
+        "expression": "headYaw",
+        "from": -32,
+        "to": 32
+      },
+      "alternate": {
+        "expression": "jawOpen",
+        "above": 0.145
+      },
+      "flex": 0.34,
+      "curve": 0.12
+    }
+  ]
+}

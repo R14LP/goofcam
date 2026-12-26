@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Clown",
+    "tr": "Palyaço"
+  },
+  "category": "dark",
+  "order": 82,
+  "layers": [
+    {
+      "type": "faceTexture",
+      "texture": "paint.webp",
+      "opacity": 0.85
+    },
+    {
+      "type": "sprite",
+      "texture": "nose.webp",
+      "at": 4,
+      "width": 0.29,
+      "offset": [
+        0,
+        0,
+        0.06
+      ],
+      "curve": 0.12,
+      "flex": 0
+    }
+  ]
+}

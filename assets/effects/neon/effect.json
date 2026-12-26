@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "Neon",
+    "tr": "Neon"
+  },
+  "category": "color",
+  "order": 91,
+  "layers": [
+    {
+      "type": "style",
+      "look": "neon"
+    }
+  ],
+  "featured": true
+}

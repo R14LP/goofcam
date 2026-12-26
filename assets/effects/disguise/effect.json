@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Groucho",
+    "tr": "Bıyıklı Gözlük"
+  },
+  "category": "funny",
+  "order": 20,
+  "layers": [
+    {
+      "type": "sprite",
+      "at": [
+        33,
+        263
+      ],
+      "texture": "disguise.webp",
+      "width": 1.08,
+      "offset": [
+        0,
+        0.12,
+        0.05
+      ],
+      "curve": 0.17
+    }
+  ],
+  "featured": true
+}

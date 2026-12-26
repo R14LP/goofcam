@@ -1,0 +1,69 @@
+{
+  "name": {
+    "en": "Flower Crown",
+    "tr": "Çiçek Tacı"
+  },
+  "category": "cute",
+  "order": 7,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.75,
+      "brighten": 0.14
+    },
+    {
+      "type": "faceTexture",
+      "texture": "blush.webp",
+      "blend": "multiply",
+      "opacity": 0.8
+    },
+    {
+      "type": "warp",
+      "points": [
+        {
+          "at": 159,
+          "radius": 0.2,
+          "bulge": 0.14
+        },
+        {
+          "at": 386,
+          "radius": 0.2,
+          "bulge": 0.14
+        },
+        {
+          "at": 152,
+          "radius": 0.4,
+          "shift": [
+            0,
+            -0.03
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sprite",
+      "texture": "flowers.webp",
+      "at": 10,
+      "width": 1.42,
+      "offset": [
+        0,
+        0.19,
+        0.02
+      ],
+      "curve": 0.2,
+      "flex": 0.15
+    },
+    {
+      "type": "color",
+      "saturation": 1.06,
+      "brightness": 0.02,
+      "highlights": [
+        0.06,
+        0.03,
+        0.02
+      ],
+      "highlightsAmount": 1
+    }
+  ],
+  "featured": true
+}

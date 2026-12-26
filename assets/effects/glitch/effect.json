@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Glitch",
+    "tr": "Sinyal Bozukluğu"
+  },
+  "category": "color",
+  "order": 92,
+  "layers": [
+    {
+      "type": "style",
+      "look": "glitch"
+    }
+  ]
+}

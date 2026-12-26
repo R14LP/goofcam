@@ -1,0 +1,86 @@
+{
+  "name": {
+    "en": "Heart Eyes",
+    "tr": "Kalp Gözler"
+  },
+  "category": "cute",
+  "order": 5,
+  "layers": [
+    {
+      "type": "retouch",
+      "amount": 0.6,
+      "brighten": 0.12
+    },
+    {
+      "type": "faceTexture",
+      "texture": "blush.webp",
+      "blend": "multiply",
+      "opacity": 1.0
+    },
+    {
+      "type": "sprite",
+      "texture": "heart.webp",
+      "at": [
+        33,
+        7,
+        163,
+        144,
+        145,
+        153,
+        154,
+        155,
+        133,
+        173,
+        157,
+        158,
+        159,
+        160,
+        161,
+        246
+      ],
+      "width": 0.52,
+      "offset": [
+        0,
+        0.0,
+        0.05
+      ],
+      "billboard": true,
+      "frames": 12,
+      "columns": 6,
+      "fps": 14
+    },
+    {
+      "type": "sprite",
+      "texture": "heart.webp",
+      "at": [
+        263,
+        249,
+        390,
+        373,
+        374,
+        380,
+        381,
+        382,
+        362,
+        398,
+        384,
+        385,
+        386,
+        387,
+        388,
+        466
+      ],
+      "width": 0.52,
+      "offset": [
+        0,
+        0.0,
+        0.05
+      ],
+      "billboard": true,
+      "frames": 12,
+      "columns": 6,
+      "fps": 14
+    }
+  ],
+  "featured": true
+}
