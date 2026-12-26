@@ -2,7 +2,7 @@
 
 **Face effects for any program that uses a webcam.** Goofcam takes your camera, puts an effect on it, and shows up in Discord, Zoom, Teams, OBS or your browser as a camera of its own. Free, open source and written in Rust, for Windows 11 (64 bit).
 
-[Türkçe](README.tr.md) · [Download](https://github.com/R14LP/goofcam/releases/latest)
+[Download](https://github.com/R14LP/goofcam/releases/latest)
 
 ![The Goofcam window](docs/interface.png)
 

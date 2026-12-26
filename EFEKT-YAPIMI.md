@@ -1,6 +1,6 @@
 # Efekt yapımı
 
-Kolay yol **Goofcam Efekt Editörü**: kod yazmadan, canlı önizlemeyle aynı dosyaları üretir (bkz. [README.tr.md](README.tr.md)). Bu sayfa dosya biçimini anlatır.
+Kolay yol **Goofcam Efekt Editörü**: kod yazmadan, canlı önizlemeyle aynı dosyaları üretir (bkz. [README.md](README.md)). Bu sayfa dosya biçimini anlatır.
 
 Her efekt bir klasördür. Programda **Ayarlar → Kendi efektlerin → Klasörü aç** doğru yeri açar (`%APPDATA%\Goofcam\effects`). Programı yeniden başlatınca yeni efekt **Kendi Efektlerin** kategorisinde çıkar, dosyada hata varsa orada yazar.
 
